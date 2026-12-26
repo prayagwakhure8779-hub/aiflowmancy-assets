@@ -1,0 +1,89 @@
+{
+ "repo": "aiflowmancy-assets",
+ "channel": "Foundry & Orbit (history, cause and effect)",
+ "visibility": "PUBLIC - only music, sound effects, loops, AI-made art and public-domain/CC0 material may live here",
+ "rules": [
+  "No stock footage here (licence does not allow redistribution); link at render time instead",
+  "No real person likeness, no logos of real brands",
+  "Per-video folders (videos/<slug>/) are created before render and deleted after publish",
+  "Permanent assets are listed in this manifest; Brain's Asset list step checks it before a video enters production",
+  "YouTube Audio Library tracks must not be re-hosted"
+ ],
+ "folders": {
+  "music": {
+   "status": "legacy tech-era moods; history music family to be added",
+   "files": [
+    "aiflowmancy-bg-calm-01.mp3",
+    "aiflowmancy-bg-calm-02.mp3",
+    "aiflowmancy-mood-calm.mp3",
+    "aiflowmancy-mood-curious.mp3",
+    "aiflowmancy-mood-tense.mp3",
+    "aiflowmancy-mood-upbeat.mp3"
+   ]
+  },
+  "sfx": {
+   "status": "legacy 37 sounds; history/object sounds to be added",
+   "files": [
+    "bubble_pop.mp3",
+    "button_press.mp3",
+    "checkmark.mp3",
+    "click.mp3",
+    "data_stream.mp3",
+    "ding.mp3",
+    "ding_soft.mp3",
+    "error.mp3",
+    "glitch.mp3",
+    "heartbeat_low.mp3",
+    "hit.mp3",
+    "impact_deep.mp3",
+    "keyboard_burst.mp3",
+    "list_ticks.mp3",
+    "notification.mp3",
+    "page_turn.mp3",
+    "pop.mp3",
+    "riser.mp3",
+    "scan.mp3",
+    "shutter.mp3",
+    "soft_thud.mp3",
+    "sparkle.mp3",
+    "success.mp3",
+    "sweep_bright.mp3",
+    "swipe.mp3",
+    "text_slide.mp3",
+    "tick.mp3",
+    "type.mp3",
+    "unlock.mp3",
+    "warning.mp3",
+    "whoosh.mp3",
+    "whoosh_down.mp3",
+    "whoosh_long.mp3",
+    "whoosh_up.mp3",
+    "zip_tech.mp3"
+   ]
+  },
+  "bg": {
+   "status": "legacy loops",
+   "files": [
+    "bg_navy.mp4",
+    "bg_teal.mp4",
+    "bg_violet.mp4"
+   ]
+  },
+  "maps": {
+   "status": "planned",
+   "note": "public-domain / CC0 maps only"
+  },
+  "textures": {
+   "status": "planned",
+   "note": "paper, parchment, film grain, light leaks (self-made or CC0)"
+  },
+  "cutouts": {
+   "status": "planned",
+   "note": "public-domain objects"
+  },
+  "videos": {
+   "status": "temporary",
+   "note": "per-video working folders, deleted after publish"
+  }
+ }
+}
