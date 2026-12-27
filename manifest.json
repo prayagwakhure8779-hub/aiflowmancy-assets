@@ -11,14 +11,15 @@
  ],
  "folders": {
   "music": {
-   "status": "legacy tech-era moods; history music family to be added",
+   "status": "history music family: history-mood-curious.mp3 (approved by user 27 Dec); more tracks to be added in the same family (felt piano, warm cello, soft analog pulse)",
    "files": [
     "aiflowmancy-bg-calm-01.mp3",
     "aiflowmancy-bg-calm-02.mp3",
     "aiflowmancy-mood-calm.mp3",
     "aiflowmancy-mood-curious.mp3",
     "aiflowmancy-mood-tense.mp3",
-    "aiflowmancy-mood-upbeat.mp3"
+    "aiflowmancy-mood-upbeat.mp3",
+    "history-mood-curious.mp3"
    ]
   },
   "sfx": {
